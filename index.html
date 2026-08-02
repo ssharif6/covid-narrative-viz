@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>COVID Narrative Visualization</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <h1>COVID Confirmed Cases - Narrative Visualization</h1>
+  <p>
+    Interactive slideshow of Johns Hopkins confirmed COVID-19 cases
+    (weekly samples). Use Next/Back to move between scenes. Scene 4 lets you
+    pick a country. Hover points for exact values.
+  </p>
+
+  <p id="scene-label"><b>Scene 1 of 4</b></p>
+  <h2 id="scene-title">Loading...</h2>
+  <p id="scene-caption"></p>
+
+  <div id="explore-controls" hidden>
+    <label for="country-select">Country: </label>
+    <select id="country-select"></select>
+    <span> (hover the line for details)</span>
+  </div>
+
+  <div id="chart-wrap">
+    <svg id="chart" width="900" height="420"></svg>
+    <div id="tooltip" hidden></div>
+  </div>
+
+  <div id="nav">
+    <button type="button" id="btn-prev">Back</button>
+    <span id="dots"></span>
+    <button type="button" id="btn-next">Next</button>
+  </div>
+
+  <p id="source">
+    Data: JHU CSSE COVID-19 time series (confirmed), sampled weekly.
+  </p>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+  max-width: 920px;
+  color: #222;
+}
+
+h1 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 8px 0 4px;
+}
+
+#scene-caption {
+  margin-top: 0;
+  color: #444;
+}
+
+#explore-controls {
+  margin: 8px 0 12px;
+}
+
+#explore-controls[hidden] {
+  display: none !important;
+}
+
+#chart-wrap {
+  position: relative;
+  border: 1px solid #ccc;
+  background: #fff;
+  width: 900px;
+  height: 420px;
+}
+
+#chart {
+  display: block;
+}
+
+#tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: #fff;
+  border: 1px solid #666;
+  padding: 4px 6px;
+  font-size: 12px;
+  z-index: 5;
+}
+
+#nav {
+  margin-top: 10px;
+}
+
+#nav button {
+  margin-right: 6px;
+  padding: 4px 10px;
+  font-size: 14px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  margin: 0 3px;
+  border: 1px solid #666;
+  background: #ddd;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #4477aa;
+}
+
+#source {
+  margin-top: 16px;
+  font-size: 12px;
+  color: #555;
+}
+
+.axis path,
+.axis line {
+  stroke: #888;
+  fill: none;
+}
+
+.axis text {
+  font-size: 11px;
+  fill: #333;
+}
+
+.anno-label {
+  font-size: 11px;
+  fill: #222;
+}
